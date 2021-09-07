@@ -6,4 +6,4 @@ Welcome to the backend-desafio-gama wiki!
 ## DER
 
 
-![DER](https://github.com/ACME-LTDA/backend-desafio-gama/blob/main/images/DERF1.png)
+![DER](https://github.com/ACME-LTDA/backend-desafio-gama/blob/projeto-gustavo/images/DERF1.png)
